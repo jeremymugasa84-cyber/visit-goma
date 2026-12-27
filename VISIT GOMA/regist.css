@@ -1,7 +1,7 @@
 body {
     margin: 0;
     font-family: sans-serif;
-    background-image: url(goma.jpg);
+    background-image: url("./images/goma.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

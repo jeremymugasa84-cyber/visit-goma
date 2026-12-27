@@ -90,7 +90,7 @@ nav a {
 .hero {
     position: relative;
     height: 100vh;
-    background-image: url('lake-kivu-1.jpg');
+    background-image: url('./images/lake-kivu-1.jpg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
